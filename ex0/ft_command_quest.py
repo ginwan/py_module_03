@@ -2,9 +2,6 @@ import sys
 
 
 def ft_command_quest():
-    """
-    Function to execute a command quest.
-    """
     print("=== Command Quest ===")
 
     print(f"Program name: {sys.argv[0]}")
