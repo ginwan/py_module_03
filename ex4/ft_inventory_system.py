@@ -3,7 +3,6 @@ import sys
 
 def ft_inventory_system() -> None:
     inventory = dict()
-    list_item = []
 
     print("=== Inventory System Analysis ===")
     if len(sys.argv) > 1:
