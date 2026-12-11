@@ -18,13 +18,15 @@ def ft_inventory_system() -> None:
                     else:
                         quantity = int(parts[1])
                         inventory.update({parts[0]: quantity})
-                        list_item.append(parts[0])
                 except ValueError as e:
                     print(f"Quantity error for '{parts[0]}': {e}")
 
-        total = sum(inventory.values())
         print(f"Inventory: {inventory}")
+
+        list_item = list(inventory.keys())
         print(f"List Item: {list_item}")
+
+        total = sum(inventory.values())
         print(f"Total quantity of the {len(inventory)} items: "
               f"{total}"
               )
