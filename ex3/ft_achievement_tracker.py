@@ -2,7 +2,7 @@ import random
 
 
 def gen_player_achievements(achievements: list[str]) -> set[str]:
-    num = random.randint(4, 15)
+    num = random.randint(4, 12)
     get_random_set = random.sample(achievements, num)
     achievements_set = set(get_random_set)
     return achievements_set
