@@ -28,15 +28,15 @@ def ft_achievement_tracker() -> None:
         ]
     alice = gen_player_achievements(achievements)
     bob = gen_player_achievements(achievements)
-    charlies = gen_player_achievements(achievements)
+    charlie = gen_player_achievements(achievements)
     dylan = gen_player_achievements(achievements)
-    union = set.union(alice, bob, charlies, dylan)
-    intersection = set.intersection(alice, bob, charlies, dylan)
+    union = set.union(alice, bob, charlie, dylan)
+    intersection = set.intersection(alice, bob, charlie, dylan)
 
     print("=== Achievement Tracker System ===\n")
     print(f"Player Alice: {alice}")
     print(f"Player Bob: {bob}")
-    print(f"Player Charlies: {charlies}")
+    print(f"Player Charlie: {charlie}")
     print(f"Player Dylan: {dylan}\n")
 
     print("All distinct achievements: "
@@ -46,16 +46,16 @@ def ft_achievement_tracker() -> None:
           f"{intersection}\n"
           )
     print("Only Alice has: "
-          f"{set.difference(alice, bob, charlies, dylan)}"
+          f"{set.difference(alice, bob, charlie, dylan)}"
           )
     print("Only Bob has: "
-          f"{set.difference(bob, alice, charlies, dylan)}"
+          f"{set.difference(bob, alice, charlie, dylan)}"
           )
-    print("Only Charlies has: "
-          f"{set.difference(charlies, bob, alice, dylan)}"
+    print("Only Charlie has: "
+          f"{set.difference(charlie, bob, alice, dylan)}"
           )
     print("Only Dylan has: "
-          f"{set.difference(dylan, charlies, bob, alice)}\n"
+          f"{set.difference(dylan, charlie, bob, alice)}\n"
           )
     print("Alice is missing: "
           f"{set.difference(set(achievements), alice)}"
@@ -63,8 +63,8 @@ def ft_achievement_tracker() -> None:
     print("Bob is missing: "
           f"{set.difference(set(achievements), bob)}"
           )
-    print("Charlies is missing: "
-          f"{set.difference(set(achievements), charlies)}"
+    print("Charlie is missing: "
+          f"{set.difference(set(achievements), charlie)}"
           )
     print("Dylan is missing: "
           f"{set.difference(set(achievements), dylan)}"
